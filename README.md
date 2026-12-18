@@ -8,6 +8,8 @@ A Python tool (standard library only) that integrates telemetry from different d
 - **Open-Meteo** for outdoor temperature and humidity, no API key needed
 - **A built-in simulator**, so it runs out of the box with demo data and no hardware
 
+Demo video (90 s): https://youtu.be/YFkezVKCZiE
+
 ## Quick start
 
 No installation step. Clone and run:

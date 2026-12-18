@@ -1,0 +1,485 @@
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.5, "unit": "\u00b0C", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.1, "unit": "\u00b0C", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.1, "unit": "\u00b0C", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 10.3, "unit": "\u00b0C", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T21:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.5, "unit": "\u00b0C", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.1, "unit": "\u00b0C", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.0, "unit": "\u00b0C", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 9.8, "unit": "\u00b0C", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T22:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.4, "unit": "\u00b0C", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.0, "unit": "\u00b0C", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 9.2, "unit": "\u00b0C", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T22:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.3, "unit": "\u00b0C", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.9, "unit": "\u00b0C", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 8.7, "unit": "\u00b0C", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T23:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.3, "unit": "\u00b0C", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.9, "unit": "\u00b0C", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 8.2, "unit": "\u00b0C", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-17T23:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.2, "unit": "\u00b0C", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.8, "unit": "\u00b0C", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.8, "unit": "\u00b0C", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T00:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.2, "unit": "\u00b0C", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.7, "unit": "\u00b0C", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.4, "unit": "\u00b0C", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T00:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.2, "unit": "\u00b0C", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.2, "unit": "\u00b0C", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.7, "unit": "\u00b0C", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.1, "unit": "\u00b0C", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T01:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.1, "unit": "\u00b0C", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.6, "unit": "\u00b0C", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.8, "unit": "\u00b0C", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T01:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.1, "unit": "\u00b0C", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.5, "unit": "\u00b0C", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.6, "unit": "\u00b0C", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T02:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.0, "unit": "\u00b0C", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.5, "unit": "\u00b0C", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.5, "unit": "\u00b0C", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T02:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.0, "unit": "\u00b0C", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.4, "unit": "\u00b0C", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.5, "unit": "\u00b0C", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T03:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.9, "unit": "\u00b0C", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.4, "unit": "\u00b0C", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.5, "unit": "\u00b0C", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T03:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.8, "unit": "\u00b0C", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.4, "unit": "\u00b0C", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.7, "unit": "\u00b0C", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T04:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.1, "unit": "\u00b0C", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.8, "unit": "\u00b0C", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 6.9, "unit": "\u00b0C", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T04:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.2, "unit": "\u00b0C", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.7, "unit": "\u00b0C", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.1, "unit": "\u00b0C", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T05:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.2, "unit": "\u00b0C", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.6, "unit": "\u00b0C", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.5, "unit": "\u00b0C", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T05:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.3, "unit": "\u00b0C", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.5, "unit": "\u00b0C", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 7.9, "unit": "\u00b0C", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T06:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.3, "unit": "\u00b0C", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.4, "unit": "\u00b0C", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 8.3, "unit": "\u00b0C", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T06:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.4, "unit": "\u00b0C", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.3, "unit": "\u00b0C", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 8.8, "unit": "\u00b0C", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T07:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.4, "unit": "\u00b0C", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.2, "unit": "\u00b0C", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.3, "unit": "\u00b0C", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 9.4, "unit": "\u00b0C", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T07:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.5, "unit": "\u00b0C", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.1, "unit": "\u00b0C", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.4, "unit": "\u00b0C", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 9.9, "unit": "\u00b0C", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T08:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.5, "unit": "\u00b0C", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.1, "unit": "\u00b0C", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.4, "unit": "\u00b0C", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 10.5, "unit": "\u00b0C", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T08:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.6, "unit": "\u00b0C", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.0, "unit": "\u00b0C", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.5, "unit": "\u00b0C", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 11.1, "unit": "\u00b0C", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T09:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.7, "unit": "\u00b0C", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.9, "unit": "\u00b0C", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.5, "unit": "\u00b0C", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 11.7, "unit": "\u00b0C", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T09:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.7, "unit": "\u00b0C", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.9, "unit": "\u00b0C", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.6, "unit": "\u00b0C", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 12.2, "unit": "\u00b0C", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T10:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.8, "unit": "\u00b0C", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.6, "unit": "\u00b0C", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 12.8, "unit": "\u00b0C", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T10:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.9, "unit": "\u00b0C", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.7, "unit": "\u00b0C", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 13.3, "unit": "\u00b0C", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T11:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.9, "unit": "\u00b0C", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.7, "unit": "\u00b0C", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 13.8, "unit": "\u00b0C", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T11:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.0, "unit": "\u00b0C", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.8, "unit": "\u00b0C", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.2, "unit": "\u00b0C", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T12:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.0, "unit": "\u00b0C", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.9, "unit": "\u00b0C", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.6, "unit": "\u00b0C", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T12:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.0, "unit": "\u00b0C", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.8, "unit": "\u00b0C", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 22.9, "unit": "\u00b0C", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.9, "unit": "\u00b0C", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T13:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.9, "unit": "\u00b0C", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.0, "unit": "\u00b0C", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.2, "unit": "\u00b0C", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T13:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -17.9, "unit": "\u00b0C", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.1, "unit": "\u00b0C", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.4, "unit": "\u00b0C", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T14:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.0, "unit": "\u00b0C", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.1, "unit": "\u00b0C", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.5, "unit": "\u00b0C", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T14:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.0, "unit": "\u00b0C", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.2, "unit": "\u00b0C", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.5, "unit": "\u00b0C", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T15:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.1, "unit": "\u00b0C", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.2, "unit": "\u00b0C", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.5, "unit": "\u00b0C", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T15:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.2, "unit": "\u00b0C", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.2, "unit": "\u00b0C", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.3, "unit": "\u00b0C", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T16:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.1, "unit": "\u00b0C", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.2, "unit": "\u00b0C", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 15.1, "unit": "\u00b0C", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T16:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.0, "unit": "\u00b0C", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.3, "unit": "\u00b0C", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.9, "unit": "\u00b0C", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T17:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 4.0, "unit": "\u00b0C", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.4, "unit": "\u00b0C", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.5, "unit": "\u00b0C", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T17:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 3.9, "unit": "\u00b0C", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.5, "unit": "\u00b0C", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 14.1, "unit": "\u00b0C", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T18:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 7.4, "unit": "\u00b0C", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.6, "unit": "\u00b0C", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 13.7, "unit": "\u00b0C", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T18:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 7.1, "unit": "\u00b0C", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.7, "unit": "\u00b0C", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 13.2, "unit": "\u00b0C", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Oven", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T19:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 6.9, "unit": "\u00b0C", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.8, "unit": "\u00b0C", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "ready", "unit": "", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.3, "unit": "\u00b0C", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 12.6, "unit": "\u00b0C", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T19:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 6.6, "unit": "\u00b0C", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.9, "unit": "\u00b0C", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "run", "unit": "", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 430, "unit": "W", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.2, "unit": "\u00b0C", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 12.1, "unit": "\u00b0C", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T20:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 6.3, "unit": "\u00b0C", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -18.9, "unit": "\u00b0C", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "run", "unit": "", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 430, "unit": "W", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.2, "unit": "\u00b0C", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 11.5, "unit": "\u00b0C", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T20:34:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 6.0, "unit": "\u00b0C", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.0, "unit": "\u00b0C", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "run", "unit": "", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 430, "unit": "W", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.1, "unit": "\u00b0C", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 10.9, "unit": "\u00b0C", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T21:04:00Z"}
+{"device": "Kitchen Fridge (cooler)", "source": "smartthings", "metric": "temperature", "value": 5.8, "unit": "\u00b0C", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Kitchen Fridge (freezer)", "source": "smartthings", "metric": "temperature", "value": -19.1, "unit": "\u00b0C", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "machine_state", "value": "finished", "unit": "", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Washing Machine", "source": "smartthings", "metric": "power", "value": 2, "unit": "W", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "temperature", "value": 23.1, "unit": "\u00b0C", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "setpoint", "value": 22, "unit": "\u00b0C", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Living Room AC", "source": "smartthings", "metric": "power_state", "value": "on", "unit": "", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "temperature", "value": 10.3, "unit": "\u00b0C", "timestamp": "2026-12-18T21:34:00Z"}
+{"device": "Outdoor", "source": "open-meteo", "metric": "humidity", "value": 66, "unit": "%", "timestamp": "2026-12-18T21:34:00Z"}
